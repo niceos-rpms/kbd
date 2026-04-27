@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kbd-project.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "kbd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "kbd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.8.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3aad60582b5ec5c724121f87c3647cd58d842de5b5711ed1719af93217c1daab"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f22aa369652600b2853deea996c6ed4d9e90a53938e2c6eeee152264d7a35eae"
+        }
+      ],
+      "purl": "pkg:rpm/kbd@2.8.0-1",
+      "type": "library",
+      "version": "2.8.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "01f5806da7d1d34f594b7b2a6ae1ab23215344cf1064e8edcd3a90fef9776a11"
+        }
+      ],
+      "name": "kbd-2.8.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.kernel.org/pub/linux/utils/kbd/kbd-2.8.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "kbd-2.8.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8be28dcb11420624a500f2ea4fe975f771174bffee50e54ec8cd295a2dec104e"
+        }
+      ],
+      "name": "kbd-2.8.0-backspace-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/lfs/development/kbd-2.8.0-backspace-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "kbd-2.8.0-backspace-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kbd-project.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "kbd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "kbd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.8.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3aad60582b5ec5c724121f87c3647cd58d842de5b5711ed1719af93217c1daab"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f22aa369652600b2853deea996c6ed4d9e90a53938e2c6eeee152264d7a35eae"
+        }
+      ],
+      "purl": "pkg:rpm/kbd@2.8.0-1",
+      "type": "library",
+      "version": "2.8.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

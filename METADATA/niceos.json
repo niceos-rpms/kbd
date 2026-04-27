@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:kbd:kbd:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "check-devel"
+    ],
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Provides": [
+      "kbd-legacy = 2.8.0-1",
+      "kbd-misc = 2.8.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/kbd@2.8.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f22aa369652600b2853deea996c6ed4d9e90a53938e2c6eeee152264d7a35eae",
+  "metadata_format": 2,
+  "package_dir": "kbd",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/kbd.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "kbd-2.8.0.tar.xz",
+        "gost12": "0492dbac0c103d45a8616138850f43f773eca35796a7d3fabcd93dc364db6e9c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "kbd-2.8.0.tar.xz",
+        "remote_url": "https://www.kernel.org/pub/linux/utils/kbd/kbd-2.8.0.tar.xz",
+        "sha256": "01f5806da7d1d34f594b7b2a6ae1ab23215344cf1064e8edcd3a90fef9776a11",
+        "size": 1482152,
+        "token": "https://www.kernel.org/pub/linux/utils/kbd/kbd-2.8.0.tar.xz",
+        "wanted": "kbd-2.8.0.tar.xz"
+      },
+      {
+        "dst_name": "kbd-2.8.0-backspace-1.patch",
+        "gost12": "64327b46b6b9b6be4cfcf4fc1adbd95bc1fbee3d5a5d724170b9bcae0e62f51b",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "kbd-2.8.0-backspace-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/lfs/development/kbd-2.8.0-backspace-1.patch",
+        "sha256": "8be28dcb11420624a500f2ea4fe975f771174bffee50e54ec8cd295a2dec104e",
+        "size": 12640,
+        "token": "https://www.linuxfromscratch.org/patches/lfs/development/kbd-2.8.0-backspace-1.patch",
+        "wanted": "kbd-2.8.0-backspace-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.8.0-1",
+    "gost12": "8fb7fab89fd61813ccaa81bff7317e4110132a15d1ae942eeb977c15f2036535",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "kbd",
+    "preprocessed_sha256": "577ca11ed4604d85aaf8bbd8326f4667dfc18ec6e3a16f71a969d6f9006041e9",
+    "release": "1",
+    "sha256": "3aad60582b5ec5c724121f87c3647cd58d842de5b5711ed1719af93217c1daab",
+    "summary": "Utilities for configuring and managing keyboards",
+    "url": "https://kbd-project.org/",
+    "version": "2.8.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "kbd-project.org",
+      "www.kernel.org",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

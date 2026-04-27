@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "kbd-2.8.0.tar.xz",
+      "gost12": "0492dbac0c103d45a8616138850f43f773eca35796a7d3fabcd93dc364db6e9c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "kbd-2.8.0.tar.xz",
+      "remote_url": "https://www.kernel.org/pub/linux/utils/kbd/kbd-2.8.0.tar.xz",
+      "sha256": "01f5806da7d1d34f594b7b2a6ae1ab23215344cf1064e8edcd3a90fef9776a11",
+      "size": 1482152,
+      "token": "https://www.kernel.org/pub/linux/utils/kbd/kbd-2.8.0.tar.xz",
+      "wanted": "kbd-2.8.0.tar.xz"
+    },
+    {
+      "dst_name": "kbd-2.8.0-backspace-1.patch",
+      "gost12": "64327b46b6b9b6be4cfcf4fc1adbd95bc1fbee3d5a5d724170b9bcae0e62f51b",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "kbd-2.8.0-backspace-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/lfs/development/kbd-2.8.0-backspace-1.patch",
+      "sha256": "8be28dcb11420624a500f2ea4fe975f771174bffee50e54ec8cd295a2dec104e",
+      "size": 12640,
+      "token": "https://www.linuxfromscratch.org/patches/lfs/development/kbd-2.8.0-backspace-1.patch",
+      "wanted": "kbd-2.8.0-backspace-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "kbd",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.8.0-1",
+    "name": "kbd",
+    "release": "1",
+    "version": "2.8.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "kbd.spec",
+    "gost12": "8fb7fab89fd61813ccaa81bff7317e4110132a15d1ae942eeb977c15f2036535",
+    "preprocessed_sha256": "577ca11ed4604d85aaf8bbd8326f4667dfc18ec6e3a16f71a969d6f9006041e9",
+    "sha256": "3aad60582b5ec5c724121f87c3647cd58d842de5b5711ed1719af93217c1daab"
+  }
+}
